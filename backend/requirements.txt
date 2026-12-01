@@ -16,8 +16,7 @@ pymupdf>=1.24.0,<2.0.0
 pytesseract>=0.3.13,<1.0.0
 pillow>=11.0.0,<12.0.0
 
-# Vector Embeddings & Vector Database (pure-Python numpy vector store — no C++ needed)
-sentence-transformers>=3.3.0,<4.0.0
+# Vector Embeddings (lightweight default; sentence-transformers is optional)
 numpy>=1.26.0,<3.0.0
 
 # Google Gemini LLM API (BYOK)

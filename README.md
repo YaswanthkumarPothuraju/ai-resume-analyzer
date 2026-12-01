@@ -26,7 +26,7 @@ An evidence-grounded resume compatibility tool that compares candidate PDFs agai
 - Backend: FastAPI, SQLAlchemy, Pydantic
 - Frontend: React 18, Vite
 - Extraction: PyMuPDF, Tesseract
-- Embeddings: sentence-transformers with a NumPy fallback
+- Embeddings: built-in NumPy hashing by default; optional sentence-transformers for higher-quality semantic embeddings
 - Database: SQLite or PostgreSQL
 - Testing: pytest and FastAPI TestClient
 
@@ -73,6 +73,8 @@ Copy-Item .env.example .env
 ```
 
 The default `.env.example` uses SQLite and creates `data\resume_analyzer.db` automatically when run from the repository root.
+
+The lightweight default embedding implementation is used when Sentence Transformers is not installed. To enable the optional Sentence Transformers model locally, install `backend\requirements-embeddings.txt` after the base requirements. Vercel deploys use the lightweight default to stay within the serverless bundle-size limit.
 
 For PostgreSQL, replace `DATABASE_URL` in `.env` with:
 

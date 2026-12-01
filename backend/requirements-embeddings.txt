@@ -1,0 +1,3 @@
+# Optional large model for higher-quality semantic embeddings.
+# The default requirements use the built-in NumPy hashing embedder.
+sentence-transformers>=3.3.0,<4.0.0
