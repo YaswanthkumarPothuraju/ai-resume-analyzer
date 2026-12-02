@@ -1,4 +1,4 @@
-# AI-Powered Resume Analyzer & HR Bulk Screening
+# AI-Powered Resume Analyzer & HR Bulk Screening https://ai-resume-analyzer-delta-pink-93.vercel.app/
 
 An evidence-grounded resume compatibility tool that compares candidate PDFs against a job description. The backend uses FastAPI and SQLAlchemy, while the React frontend provides individual and bulk-screening workflows.
 
